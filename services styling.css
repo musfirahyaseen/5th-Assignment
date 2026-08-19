@@ -1,0 +1,316 @@
+/*=========================
+SERVICES PAGE
+=========================*/
+body{
+    font-family: century;
+    font-size: medium;
+    margin: 0%;
+}
+/* Header */
+
+header{
+
+background:purple;
+padding:1px 0;
+margin-left: -8px;
+
+margin-top: -8px;
+
+}
+
+header .container{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+}
+
+.logo h2{
+
+color:white;
+font-size:34px;
+margin-left: 15px;
+
+}
+
+.logo span{
+
+color:#e1bee7;
+
+}
+
+nav ul{
+
+display:flex;
+list-style:none;
+margin-right: 20px;
+padding: 10px 25px;
+
+}
+
+nav ul li{
+
+margin-left:40px;
+
+}
+
+nav ul li a{
+
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:.4s;
+
+}
+
+nav ul li a:hover{
+
+color:#f8bbff;
+
+}
+
+.btn-nav{
+
+background:white;
+color:purple;
+padding:10px 20px;
+border-radius:30px;
+
+}
+.active{
+color:#f8bbff;
+}
+
+/* Bannar */
+.Container{
+    text-align: center;
+    font-size: x-large;
+    background-color: lightgray;
+    margin-top: -8px;
+    padding: 25px;
+    margin-left: -8px;
+    
+    color: purple;
+    
+    
+}
+.services-page{
+
+padding:80px 0;
+background:#ffffff;
+text-align:center;
+padding-top: 20px;
+
+}
+
+.services-page h2{
+
+font-size:42px;
+color:purple;
+margin-bottom:15px;
+
+
+}
+
+.service-text{
+
+width:70%;
+margin:auto;
+font-size:18px;
+line-height:1.8;
+color:#3b3a3a;
+margin-bottom:50px;
+text-align: center;
+
+}
+
+.services-grid{
+
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:30px;
+
+}
+
+.service-card{
+
+background:#fff;
+padding:35px 25px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.4s;
+text-align:center;
+
+}
+
+.service-card:hover{
+
+transform:translateY(-10px);
+box-shadow:0 15px 35px rgb(0, 0, 0);
+border-radius: 50px;
+background-color: peachpuff
+
+}
+
+.service-icon{
+
+width:80px;
+height:80px;
+margin:auto;
+margin-bottom:20px;
+background:purple;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:35px;
+color:white;
+
+}
+
+.service-card h3{
+
+color:purple;
+margin-bottom:15px;
+font-size:24px;
+
+}
+
+.service-card p{
+
+line-height:1.8;
+color:#555;
+margin-bottom:25px;
+
+}
+
+.service-btn{
+
+display:inline-block;
+padding:12px 28px;
+background:purple;
+color:white;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+transition:2s;
+
+}
+
+.service-btn:hover{
+
+background:purple;
+
+
+}
+
+/* Why Choose */
+
+.why-bank{
+
+padding:80px 0;
+background:#f4f0ff;
+text-align:center;
+margin-left: -8px;
+
+}
+
+.why-bank h2{
+
+font-size:42px;
+color:purple;
+margin-bottom:50px;
+
+}
+
+.why-grid{
+
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:30px;
+
+}
+
+.why-box{
+
+background:white;
+padding:35px;
+border-radius:20px;
+box-shadow:0 10px 25px rgb(0, 0, 0);
+margin: 15px;
+}
+
+.why-box h3{
+
+color:purple;
+margin-bottom:15px;
+
+}
+
+.why-box p{
+
+line-height:1.8;
+color:#555;
+
+}
+/* Footer */
+
+footer{
+
+background:purple;
+color:white;
+padding:10px;
+text-align:center;
+margin-top:60px;
+margin-left: -8px;
+
+
+}
+
+/* Responsive */
+
+@media(max-width:1100px){
+
+.services-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.why-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.service-text{
+
+width:100%;
+
+}
+
+.services-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.why-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.services-page h2,
+.why-bank h2{
+
+font-size:34px;
+
+}
+
+}

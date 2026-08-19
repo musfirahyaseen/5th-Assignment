@@ -1,0 +1,278 @@
+*{
+margin:0;
+padding:2px;
+box-sizing:border-box;
+font-family: century;
+margin-left: -8px;
+}
+
+body{
+
+background:white;
+color:#333;
+margin: 0%;
+
+}
+
+.container{
+
+width:90%;
+margin:auto;
+
+
+}
+
+/* Header */
+
+header{
+
+background:purple;
+padding:18px 0;
+margin-top: -8px;
+}
+
+header .container{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+}
+
+.logo h2{
+
+color:white;
+font-size:32px;
+
+}
+
+.logo span{
+
+color:#e1bee7;
+
+}
+
+nav ul{
+
+display:flex;
+list-style:none;
+
+}
+
+nav ul li{
+
+margin-left:25px;
+
+}
+
+nav ul li a{
+
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:.4s;
+
+}
+
+nav ul li a:hover{
+
+color:#f8bbff;
+
+}
+
+.btn-nav{
+
+background:white;
+color:purple;
+padding:10px 20px;
+border-radius:30px;
+
+}
+.active{
+color:#f8bbff;
+}
+
+/* Hero */
+
+.hero{
+
+padding:80px 0;
+background:white;
+
+}
+
+.hero-content{
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+flex-wrap:wrap;
+
+}
+
+.left{
+
+width:50%;
+
+}
+
+.left h1{
+
+font-size:55px;
+color:purple;
+margin-bottom:20px;
+
+}
+
+.left p{
+
+font-size:20px;
+margin-bottom:30px;
+line-height:1.7;
+
+}
+
+.btn{
+
+display:inline-block;
+padding:15px 35px;
+background:purple;
+color:white;
+text-decoration:none;
+border-radius:35px;
+
+}
+
+.btn:hover{
+
+background:purple;
+
+}
+
+.right{
+
+width:50%;
+
+
+}
+
+.right img{
+
+width:100%;
+border-radius: 40px;
+
+}
+
+/* Features */
+
+.features{
+
+padding:80px 0;
+text-align:center;
+background-color: lightgray;
+
+}
+
+.features h2{
+
+color:purple;
+margin-bottom:50px;
+font-size:40px;
+
+}
+
+.feature-box{
+
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+
+
+}
+
+.card{
+
+width:30%;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+transition: 2s;
+
+}
+.card:hover{
+    border-radius: 50px;
+    background-color: peachpuff;
+    box-shadow:0 10px 25px rgb(0, 0, 0) 
+}
+
+.card h3{
+
+color:purple;
+margin-bottom:15px;
+
+}
+
+.card p{
+
+line-height:1.7;
+
+}
+
+/* Footer */
+
+footer{
+
+background:purple;
+color:white;
+padding:20px;
+text-align:center;
+margin-top:80px;
+
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.hero-content{
+
+flex-direction:column;
+
+}
+
+.left,
+.right{
+
+width:100%;
+text-align:center;
+
+}
+
+.right{
+
+margin-top:40px;
+
+}
+
+.feature-box{
+
+flex-direction:column;
+
+}
+
+.card{
+
+width:100%;
+margin-bottom:30px;
+
+}
+
+nav ul{
+
+flex-wrap:wrap;
+justify-content:center;
+
+}
+
+}

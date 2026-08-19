@@ -1,0 +1,415 @@
+/*=========================
+CONTACT PAGE
+==========================*/
+body{
+    font-family: century;
+    font-size: large;
+    margin: 0%;
+}
+/* Header */
+header{
+
+background:purple;
+margin-left: -10px;
+margin-top: -7px;
+
+
+}
+
+header .container{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+}
+
+.logo h2{
+
+color:white;
+font-size:32px;
+margin-left: 20px;
+
+}
+
+.logo span{
+
+color:#e1bee7;
+
+}
+
+nav ul{
+
+display:flex;
+list-style:none;
+
+}
+
+nav ul li{
+
+margin-left:25px;
+margin-right: 20px;
+
+}
+
+nav ul li a{
+
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:.4s;
+
+}
+
+nav ul li a:hover{
+
+color:#f8bbff;
+
+}
+
+.btn-nav{
+
+background:white;
+color:purple;
+padding:10px 20px;
+border-radius:30px;
+
+}
+
+.active{
+color:#f8bbff;
+}
+/* Bannar */
+.Container{
+    text-align: center;
+    font-size: x-large;
+    background-color: lightgray;
+    margin-top: -8px;
+    padding: 25px;
+    margin-left: -8px;
+    color: purple;    
+}
+
+.contact-info{
+
+padding:80px 0;
+text-align:center;
+background:white;
+
+}
+
+.contact-info h2{
+
+font-size:42px;
+color:purple;
+margin-bottom:15px;
+
+}
+
+.contact-text{
+
+width:70%;
+margin:auto;
+margin-bottom:50px;
+color:#666;
+font-size:18px;
+line-height:1.8;
+
+}
+
+.info-grid{
+
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:30px;
+
+}
+
+.info-card{
+
+background:#f4f0ff;
+padding:35px;
+border-radius:18px;
+transition:2s;
+
+}
+
+.info-card:hover{
+
+transform:translateY(-8px);
+background-color: peachpuff;
+border-radius: 30px;
+box-shadow:0 10px 25px rgb(0, 0, 0)
+
+}
+
+.info-icon{
+
+width:80px;
+height:80px;
+background:purple;
+color:white;
+font-size:35px;
+display:flex;
+justify-content:center;
+align-items:center;
+border-radius:50%;
+margin:auto;
+margin-bottom:20px;
+
+}
+
+.info-card h3{
+
+color:purple;
+margin-bottom:15px;
+
+}
+
+.info-card p{
+
+line-height:1.8;
+
+}
+
+/* Contact Form */
+
+.contact-form-section{
+
+padding:80px 0;
+background:#f4f0ff;
+
+}
+
+.contact-grid{
+
+display:grid;
+grid-template-columns:2fr 1fr;
+gap:40px;
+
+}
+
+.contact-form{
+
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+margin: 15px;
+
+}
+
+.contact-form h2{
+
+color:purple;
+margin-bottom:30px;
+
+}
+
+.contact-form input,
+.contact-form textarea{
+
+width:100%;
+padding:15px;
+margin-bottom:20px;
+border:1px solid #ddd;
+border-radius:8px;
+font-size:16px;
+
+}
+
+.contact-form textarea{
+
+resize:vertical;
+
+}
+
+.contact-form button{
+
+background:purple;
+color:white;
+border:none;
+padding:15px 35px;
+border-radius:30px;
+font-size:16px;
+cursor:pointer;
+
+}
+
+.contact-form button:hover{
+
+background:#7e57c2;
+
+}
+
+/* Side Content */
+
+.contact-side{
+
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+margin: 15px;
+}
+
+.contact-side h2{
+
+color:purple;
+margin-bottom:20px;
+
+}
+
+.contact-side p{
+
+line-height:1.8;
+color:#555;
+
+}
+
+.contact-side ul{
+
+margin-top:20px;
+padding-left:20px;
+
+}
+
+.contact-side li{
+
+margin-bottom:15px;
+
+}
+
+/* Map */
+
+.map-section{
+
+padding:80px 0;
+text-align:center;
+background:white;
+
+}
+
+.map-section h2{
+
+margin-bottom:30px;
+color:purple;
+
+}
+
+.map-section iframe{
+
+width:100%;
+height:450px;
+border:none;
+border-radius:20px;
+
+}
+
+/* FAQ */
+
+.faq{
+
+padding:80px 0;
+background:#f4f0ff;
+
+
+}
+
+.faq h2{
+
+text-align:center;
+color:purple;
+margin-bottom:50px;
+
+}
+
+.faq-grid{
+
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:30px;
+
+}
+
+.faq-card{
+
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+margin: 15px;
+}
+
+.faq-card h3{
+
+color:purple;
+margin-bottom:15px;
+
+}
+
+.faq-card p{
+
+line-height:1.8;
+color:#555;
+
+}
+/* Footer */
+
+footer{
+
+background:purple;
+color:white;
+padding:6px;
+text-align:center;
+margin-top:80px;
+margin-left: -9px;
+
+}
+
+
+/* Responsive */
+
+@media(max-width:992px){
+
+.info-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.contact-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.faq-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.info-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.contact-text{
+
+width:100%;
+
+}
+
+.contact-info h2{
+
+font-size:34px;
+
+}
+
+}
